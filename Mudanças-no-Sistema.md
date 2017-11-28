@@ -28,5 +28,5 @@ Documentos .csv:
 [ANTES](http://prntscr.com/hgkk7r) <br>.
 [DEPOIS](http://prntscr.com/hgkkgm)
 <br>
-Antes o usuário não tinha a opção de buscar o experimento que queria para poder exportar, agora ele pode fazer isso.
+Antes o usuário não tinha a opção de buscar o experimento que queria para poder exportar, fazendo com que todos fossem exportados ao documento, agora ele pode fazer isso.
 Agora, também, os documentos tem mais informações do que antes, conforme mostram as imagens.
