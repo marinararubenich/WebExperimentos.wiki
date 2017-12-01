@@ -1,1 +1,0 @@
-Comparações entre o sistema pré-teste e o sistema pós-teste em breve!
